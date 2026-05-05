@@ -2,13 +2,12 @@
 title: Explore automation opportunities
 type: epic
 status: backlog
-priority: 2
-points: 10
 tags:
-  - efficiency
-  - future
+    - efficiency
+    - future
+priority: 1
+points: 10
 ---
-
 # Epic: Explore Automation Opportunities
 
 This is just a sample tiki - feel free to remove!
