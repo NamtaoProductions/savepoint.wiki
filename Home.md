@@ -1,1 +1,1 @@
-.doc/doki/index.md
+Welcome to the savepoint wiki!
