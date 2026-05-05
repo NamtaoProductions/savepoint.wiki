@@ -12,17 +12,19 @@ tags:
 # Hello! こんにちは
 
 `tikis` are a lightweight issue-tracking and project management tool
-check it out: https://github.com/boolean-maybe/tiki
+check it out: <https://github.com/boolean-maybe/tiki>
 
 ***
 
 ## Features
+
 - [x] stored in git and always in sync
 - [x] built-in terminal UI
 - [x] AI native
 - [x] rich **Markdown** format
 
 ![Markdown](markdown.png)
+
 ## Git managed
 
 `tikis` (short for tickets) are just **Markdown** files in your repository
@@ -65,7 +67,6 @@ use Claude Code with skills to search, create, view, update and delete `tikis`
 > change it from story to a bug
 > and assign priority 1
 
-
 ## Rich Markdown format
 
 Since a tiki description is in **Markdown** you can use all of its rich formatting options
@@ -88,3 +89,4 @@ def calculate_average(numbers):
 ```
 
 Happy tiking!
+
