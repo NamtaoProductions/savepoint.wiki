@@ -1,5 +1,5 @@
 Welcome to the savepoint wiki!
 
-[doki index](.doc/doki/index.md)
+[doki index](.doc/doki/index)
 
-[[index|Documentation Index]]
+Documentation [[index]]
