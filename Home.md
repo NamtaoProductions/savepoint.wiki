@@ -1,3 +1,3 @@
 Welcome to the savepoint wiki!
 
-[[.doc/doki/index.md]]
+[doki index](.doc/doki/index.md)
